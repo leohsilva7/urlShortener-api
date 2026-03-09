@@ -1,5 +1,8 @@
-<script setup></script>
-
-<template></template>
-
-<style scoped></style>
+<script setup>
+import ShortUrlForm from '@/components/ShortUrlForm.vue';
+</script>
+<template>
+  <main>
+    <ShortUrlForm />
+  </main>
+</template>

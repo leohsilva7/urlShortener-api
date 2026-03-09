@@ -1,5 +1,8 @@
-<script setup></script>
-
-<template></template>
-
-<style scoped></style>
+<script setup>
+import LoginForm from '@/components/LoginForm.vue';
+</script>
+<template>
+  <main>
+    <LoginForm />
+  </main>
+</template>
