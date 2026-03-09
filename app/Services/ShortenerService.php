@@ -4,30 +4,36 @@ declare(strict_types=1);
 
 namespace App\Services;
 
-use http\Exception\InvalidArgumentException;
-use Tuupola\Base62;
+
+use Hashids\Hashids;
 
 final readonly class ShortenerService
 {
-    private const int MIN_OFFSET = 56_800_235_584;
+    private Hashids $hashids;
 
-    public function __construct(private Base62 $base62 = new Base62([
-        'characters' => 'xtRaB6w54dCKT2HvkF3Qirycb9NmgWVjDJze8POEShLMopIlYAq07ZuGsXU1nf',
-    ])) {}
+    public function __construct()
+    {
+        $this->hashids = new Hashids(
+            salt: 'my_url_secret_key_78_@aaA',
+            minHashLength: 7,
+            alphabet: 'XU0EKZyL6A7ftcDTSmiaWlVqRg4Gz2JhHFeQjOpYP5bd3kvunoCr19xNswIM8B'
+        );
+    }
 
     public function encode(int $id): string
     {
         if ($id <= 0) {
-            throw new InvalidArgumentException('O ID deve ser um int positivo');
+            throw new \InvalidArgumentException('O ID deve ser um inteiro positivo');
         }
-
-        return $this->base62->encodeInteger($id + self::MIN_OFFSET);
+        return $this->hashids->encode($id);
     }
 
     public function decode(string $urlEncoded): int
     {
-        $decoded = $this->base62->decodeInteger($urlEncoded);
-
-        return $decoded - self::MIN_OFFSET;
+        $decodedArray = $this->hashids->decode($urlEncoded);
+        if (empty($decodedArray)){
+            throw new \InvalidArgumentException('Hash Inválida');
+        }
+        return $decodedArray[0];
     }
 }
