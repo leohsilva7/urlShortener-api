@@ -1,0 +1,541 @@
+2026-03-08 14:57:37,321 [    627]   WARN - #c.i.s.c.i.StationSocketConnectionLoop - Discovery connection failed with NoSuchFileException (/run/user/1000/jb.station.sock)
+2026-03-08 14:57:37,499 [    805]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDefault.xml
+2026-03-08 14:57:37,499 [    805]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/sassDefault.xml
+2026-03-08 14:57:37,507 [    813]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/DqlAddonsDefault.xml
+2026-03-08 14:57:37,512 [    818]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDarcula.xml
+2026-03-08 14:57:37,515 [    821]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/DqlAddonsDarcula.xml
+2026-03-08 14:57:37,570 [    876]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - Skipping '_@user_Copilot Dark Theme' because its parent scheme 'Copilot Dark Theme' is missing.
+2026-03-08 14:57:37,741 [   1047]   WARN - #c.i.s.ComponentManagerImpl - com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+java.lang.ClassNotFoundException: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+	at com.intellij.util.lang.UrlClassLoader.findClass(UrlClassLoader.java:259)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass(ComponentManagerImpl.kt:1450)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass$default(ComponentManagerImpl.kt:1442)
+	at com.intellij.serviceContainer.ServiceDescriptorInstanceInitializer.loadInstanceClass(ServiceInstanceInitializer.kt:82)
+	at com.intellij.platform.instanceContainer.internal.LazyInstanceHolder.instanceClass(LazyInstanceHolder.kt:56)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders$process(ComponentManagerImpl.kt:1250)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders(ComponentManagerImpl.kt:1269)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllImplementationClasses(ComponentManagerImpl.kt:1242)
+	at com.intellij.configurationStore.ExportSettingsActionKt.getExportableComponentsMap(ExportSettingsAction.kt:216)
+	at com.intellij.configurationStore.ExportSettingsActionKt.getExportableComponentsMap$default(ExportSettingsAction.kt:191)
+	at com.intellij.settingsSync.core.SettingsSyncIdeMediatorImpl.getInitialSnapshot(SettingsSyncIdeMediatorImpl.kt:124)
+	at com.intellij.settingsSync.core.SettingsSyncMain$Companion.init$lambda$1(SettingsSyncMain.kt:69)
+	at com.intellij.settingsSync.core.GitSettingsLog.copyExistingSettings(GitSettingsLog.kt:165)
+	at com.intellij.settingsSync.core.GitSettingsLog.logExistingSettings(GitSettingsLog.kt:149)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.applyInitialChanges(SettingsSyncBridge.kt:147)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.access$applyInitialChanges(SettingsSyncBridge.kt:26)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invokeSuspend(SettingsSyncBridge.kt:107)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.CoroutineScopeKt.coroutineScope(CoroutineScope.kt:285)
+	at com.intellij.platform.util.progress.impl.EmptyProgressStep.withText(EmptyProgressStep.kt:22)
+	at com.intellij.platform.util.progress.StepsKt.withProgressText(steps.kt:135)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1.invokeSuspend(SettingsSyncBridge.kt:92)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+2026-03-08 14:57:37,827 [   1133]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Vcs.Operations.Popup.VcsAware' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,828 [   1134]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Vcs.Operations.Popup.VcsNameSeparator' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,828 [   1134]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Vcs.Operations.Popup.Vcs.Providers' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,828 [   1134]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Vcs.Operations.Popup.NonVcsAware' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,831 [   1137]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Vcs.Log.HighlightersActionGroup' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,834 [   1140]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'XDebugger.Code.Toolbar' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,844 [   1150]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'PhpNewGroup' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,865 [   1171]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'FileTemplateSeparatorGroup' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,865 [   1171]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'FileTemplateSeparatorGroup' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,867 [   1173]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'DatabaseView.NewGroup' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,898 [   1204]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'DatabaseView.Ddl.AddObject' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,902 [   1208]   WARN - #c.i.s.ComponentManagerImpl - com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), packagePrefix=null, state=active, parents=ContentModuleDescriptor(id=intellij.platform.execution.serviceView) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.libraries.ktor.client, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.clouds.docker.agent, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), )
+java.lang.ClassNotFoundException: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), packagePrefix=null, state=active, parents=ContentModuleDescriptor(id=intellij.platform.execution.serviceView) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.libraries.ktor.client, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.clouds.docker.agent, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), )
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass(ComponentManagerImpl.kt:1446)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass$default(ComponentManagerImpl.kt:1442)
+	at com.intellij.serviceContainer.ServiceDescriptorInstanceInitializer.loadInstanceClass(ServiceInstanceInitializer.kt:82)
+	at com.intellij.platform.instanceContainer.internal.LazyInstanceHolder.instanceClass(LazyInstanceHolder.kt:56)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders$process(ComponentManagerImpl.kt:1250)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders(ComponentManagerImpl.kt:1269)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllImplementationClasses(ComponentManagerImpl.kt:1242)
+	at com.intellij.configurationStore.ExportSettingsActionKt.getExportableComponentsMap(ExportSettingsAction.kt:216)
+	at com.intellij.configurationStore.ExportSettingsActionKt.getExportableComponentsMap$default(ExportSettingsAction.kt:191)
+	at com.intellij.settingsSync.core.SettingsSyncIdeMediatorImpl.getInitialSnapshot(SettingsSyncIdeMediatorImpl.kt:124)
+	at com.intellij.settingsSync.core.SettingsSyncMain$Companion.init$lambda$1(SettingsSyncMain.kt:69)
+	at com.intellij.settingsSync.core.GitSettingsLog.copyExistingSettings(GitSettingsLog.kt:165)
+	at com.intellij.settingsSync.core.GitSettingsLog.logExistingSettings(GitSettingsLog.kt:149)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.applyInitialChanges(SettingsSyncBridge.kt:147)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.access$applyInitialChanges(SettingsSyncBridge.kt:26)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invokeSuspend(SettingsSyncBridge.kt:107)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.CoroutineScopeKt.coroutineScope(CoroutineScope.kt:285)
+	at com.intellij.platform.util.progress.impl.EmptyProgressStep.withText(EmptyProgressStep.kt:22)
+	at com.intellij.platform.util.progress.StepsKt.withProgressText(steps.kt:135)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1.invokeSuspend(SettingsSyncBridge.kt:92)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+2026-03-08 14:57:37,917 [   1223]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'FileMenu.RemoteDevelopmentActions.Gateway' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,919 [   1225]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'ViewToolbarActionsGroup' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,922 [   1228]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'tv.twelvetone.intellij.plugins.intellivue.groups.javavue' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,922 [   1228]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'tv.twelvetone.intellij.plugins.intellivue.groups.javavue' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,923 [   1229]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'tv.twelvetone.intellij.plugins.intellivue.groups.javavue' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,932 [   1238]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'RemoteExternalToolsGroup' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,934 [   1240]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Vcs.MainMenu' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,934 [   1240]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Vcs.Specific' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,943 [   1249]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Git.MainMenu' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,943 [   1249]   WARN - #c.i.o.k.i.u.ActionsTreeUtil - No text in 'Git.MainMenu.FileActions' template presentation. Showing its action-id instead
+2026-03-08 14:57:37,949 [   1255]   WARN - #c.i.s.ComponentManagerImpl - com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+java.lang.ClassNotFoundException: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+	at com.intellij.util.lang.UrlClassLoader.findClass(UrlClassLoader.java:259)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass(ComponentManagerImpl.kt:1450)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass$default(ComponentManagerImpl.kt:1442)
+	at com.intellij.serviceContainer.ServiceDescriptorInstanceInitializer.loadInstanceClass(ServiceInstanceInitializer.kt:82)
+	at com.intellij.platform.instanceContainer.internal.LazyInstanceHolder.instanceClass(LazyInstanceHolder.kt:56)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders$process(ComponentManagerImpl.kt:1250)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders(ComponentManagerImpl.kt:1269)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllImplementationClasses(ComponentManagerImpl.kt:1242)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.findComponentClasses(SettingsSyncFiltering.kt:110)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.getRoamableCategory(SettingsSyncFiltering.kt:68)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.isSyncCategoryEnabled(SettingsSyncFiltering.kt:21)
+	at com.intellij.settingsSync.core.SettingsSyncIdeMediatorImpl.getInitialSnapshot(SettingsSyncIdeMediatorImpl.kt:126)
+	at com.intellij.settingsSync.core.SettingsSyncMain$Companion.init$lambda$1(SettingsSyncMain.kt:69)
+	at com.intellij.settingsSync.core.GitSettingsLog.copyExistingSettings(GitSettingsLog.kt:165)
+	at com.intellij.settingsSync.core.GitSettingsLog.logExistingSettings(GitSettingsLog.kt:149)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.applyInitialChanges(SettingsSyncBridge.kt:147)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.access$applyInitialChanges(SettingsSyncBridge.kt:26)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invokeSuspend(SettingsSyncBridge.kt:107)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.CoroutineScopeKt.coroutineScope(CoroutineScope.kt:285)
+	at com.intellij.platform.util.progress.impl.EmptyProgressStep.withText(EmptyProgressStep.kt:22)
+	at com.intellij.platform.util.progress.StepsKt.withProgressText(steps.kt:135)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1.invokeSuspend(SettingsSyncBridge.kt:92)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+2026-03-08 14:57:37,951 [   1257]   WARN - #c.i.s.ComponentManagerImpl - com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), packagePrefix=null, state=active, parents=ContentModuleDescriptor(id=intellij.platform.execution.serviceView) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.libraries.ktor.client, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.clouds.docker.agent, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), )
+java.lang.ClassNotFoundException: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), packagePrefix=null, state=active, parents=ContentModuleDescriptor(id=intellij.platform.execution.serviceView) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.libraries.ktor.client, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.clouds.docker.agent, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), )
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass(ComponentManagerImpl.kt:1446)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass$default(ComponentManagerImpl.kt:1442)
+	at com.intellij.serviceContainer.ServiceDescriptorInstanceInitializer.loadInstanceClass(ServiceInstanceInitializer.kt:82)
+	at com.intellij.platform.instanceContainer.internal.LazyInstanceHolder.instanceClass(LazyInstanceHolder.kt:56)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders$process(ComponentManagerImpl.kt:1250)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders(ComponentManagerImpl.kt:1269)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllImplementationClasses(ComponentManagerImpl.kt:1242)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.findComponentClasses(SettingsSyncFiltering.kt:110)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.getRoamableCategory(SettingsSyncFiltering.kt:68)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.isSyncCategoryEnabled(SettingsSyncFiltering.kt:21)
+	at com.intellij.settingsSync.core.SettingsSyncIdeMediatorImpl.getInitialSnapshot(SettingsSyncIdeMediatorImpl.kt:126)
+	at com.intellij.settingsSync.core.SettingsSyncMain$Companion.init$lambda$1(SettingsSyncMain.kt:69)
+	at com.intellij.settingsSync.core.GitSettingsLog.copyExistingSettings(GitSettingsLog.kt:165)
+	at com.intellij.settingsSync.core.GitSettingsLog.logExistingSettings(GitSettingsLog.kt:149)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.applyInitialChanges(SettingsSyncBridge.kt:147)
+	at com.intellij.settingsSync.core.SettingsSyncBridge.access$applyInitialChanges(SettingsSyncBridge.kt:26)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invokeSuspend(SettingsSyncBridge.kt:107)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1$1.invoke(SettingsSyncBridge.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.CoroutineScopeKt.coroutineScope(CoroutineScope.kt:285)
+	at com.intellij.platform.util.progress.impl.EmptyProgressStep.withText(EmptyProgressStep.kt:22)
+	at com.intellij.platform.util.progress.StepsKt.withProgressText(steps.kt:135)
+	at com.intellij.settingsSync.core.SettingsSyncBridge$initialize$1.invokeSuspend(SettingsSyncBridge.kt:92)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+2026-03-08 14:57:37,953 [   1259]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 2nd time: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+2026-03-08 14:57:37,954 [   1260]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 2nd time: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/....
+2026-03-08 14:57:37,958 [   1264]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 5th time: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+2026-03-08 14:57:37,959 [   1265]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 5th time: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/....
+2026-03-08 14:57:37,965 [   1271]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 10th time: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+2026-03-08 14:57:37,966 [   1272]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 10th time: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/....
+2026-03-08 14:57:37,980 [   1286]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 20th time: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+2026-03-08 14:57:37,981 [   1287]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 20th time: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/....
+2026-03-08 14:57:38,062 [   1368]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 50th time: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+2026-03-08 14:57:38,064 [   1370]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 50th time: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/....
+2026-03-08 14:57:40,888 [   4194]   WARN - #c.i.s.SpellCheckerManager - Couldn't load dictionary vue.dic with loader 'class org.jetbrains.vuejs.spellchecker.VueSpellcheckingDictionaryProvider'
+2026-03-08 14:57:44,108 [   7414]   WARN - #c.i.g.c.l.GrazieLoginManager - Need explicit activation dialog agreement, so skipping cloud login
+2026-03-08 14:57:44,327 [   7633]   WARN - #c.i.g.c.l.GrazieLoginManager - Need explicit activation dialog agreement, so skipping cloud login
+2026-03-08 14:58:46,733 [  70039] SEVERE - #c.i.u.j.StartupTest - Startup JCEF test is failed (because onLoadStart wasn't called). JCEF will be restarted with verbose logging.
+java.lang.Throwable: Startup JCEF test is failed (because onLoadStart wasn't called). JCEF will be restarted with verbose logging.
+	at com.intellij.openapi.diagnostic.Logger.error(Logger.java:375)
+	at com.intellij.ui.jcef.StartupTest$1.run(StartupTest.java:166)
+	at com.intellij.openapi.application.impl.ApplicationImpl$4.run(ApplicationImpl.java:334)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at com.intellij.util.concurrency.ContextCallable.lambda$call$1(ContextCallable.java:86)
+	at com.intellij.concurrency.ThreadContext.installThreadContext(threadContext.kt:305)
+	at com.intellij.util.concurrency.ContextCallable.lambda$call$2(ContextCallable.java:83)
+	at com.intellij.util.concurrency.ContextCallable.call(ContextCallable.java:96)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at com.intellij.util.concurrency.ChildContext$runInChildContext$1.invoke(propagation.kt:167)
+	at com.intellij.util.concurrency.ChildContext$runInChildContext$1.invoke(propagation.kt:167)
+	at com.intellij.util.concurrency.ChildContext.runInChildContext(propagation.kt:173)
+	at com.intellij.util.concurrency.ChildContext.runInChildContext(propagation.kt:167)
+	at com.intellij.util.concurrency.ContextRunnable.lambda$run$0(ContextRunnable.java:26)
+	at com.intellij.concurrency.ThreadContext.resetThreadContext(threadContext.kt:294)
+	at com.intellij.util.concurrency.ContextRunnable.run(ContextRunnable.java:25)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.util.concurrent.Executors$PrivilegedThreadFactory$1$1.run(Executors.java:735)
+	at java.base/java.util.concurrent.Executors$PrivilegedThreadFactory$1$1.run(Executors.java:732)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.util.concurrent.Executors$PrivilegedThreadFactory$1.run(Executors.java:732)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-08 14:58:46,734 [  70040] SEVERE - #c.i.u.j.StartupTest - PhpStorm 2025.3.3  Build #PS-253.31033.138
+2026-03-08 14:58:46,734 [  70040] SEVERE - #c.i.u.j.StartupTest - JDK: 21.0.10; VM: OpenJDK 64-Bit Server VM; Vendor: JetBrains s.r.o.
+2026-03-08 14:58:46,734 [  70040] SEVERE - #c.i.u.j.StartupTest - OS: Linux
+2026-03-08 14:58:46,734 [  70040] SEVERE - #c.i.u.j.StartupTest - Last Action: 
+[22519:22519:0308/150147.126281:ERROR:services/on_device_model/ml/gpu_blocklist.cc:120] Unable to get gpu adapter
+[22011:22011:0308/150147.126431:ERROR:services/on_device_model/public/cpp/service_client.cc:36] Unexpected on_device_model service disconnect: The device's GPU is not supported.
+2026-03-08 15:36:26,783 [2330089]   WARN - #c.i.o.v.i.h.RemoteFileInfoImpl - Virtual local file not found for /home/leo78/.cache/JetBrains/PhpStorm2025.3/httpFileSystem/catalog.json
+2026-03-08 15:36:27,731 [2331037]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:36:33,792 [2337098]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:36:38,423 [2341729]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:36:40,797 [2344103]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:36:56,759 [2360065]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:37:11,735 [2375041]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:37:26,744 [2390050]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:37:41,749 [2405055]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:37:56,755 [2420061]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:38:11,789 [2435095]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:38:26,772 [2450078]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:38:33,336 [2456642]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:38:37,689 [2460995]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:38:54,824 [2478130]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:39:07,798 [2491104]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:39:08,027 [2491333]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:39:40,510 [2523816]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\ArrayIterator<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:39:40,537 [2523843]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\class-string<#ᢐ\TEnum.>'
+2026-03-08 15:39:40,723 [2524029]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\iterable<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:39:40,724 [2524030]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:39:45,625 [2528931]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:39:48,382 [2531688]   WARN - #c.i.o.a.i.ActionUpdater - 1432 ms to call on BGT PhpParaTestRunAction#presentation@GoToAction (com.jetbrains.php.phpunit.PhpParaTestRunAction) "ParaTestRunAction"
+2026-03-08 15:40:08,022 [2551328]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:40:12,103 [2555409]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:40:14,504 [2557810]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:40:14,520 [2557826]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:40:17,224 [2560530]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:40:17,246 [2560552]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:40:17,246 [2560552]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:40:33,921 [2577227]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\ArrayIterator<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:40:33,939 [2577245]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\class-string<#ᢐ\TEnum.>'
+2026-03-08 15:40:40,229 [2583535]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\ArrayIterator<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:40:40,260 [2583566]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\class-string<#ᢐ\TEnum.>'
+2026-03-08 15:40:40,266 [2583572]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\iterable<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:40:40,267 [2583573]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:40:47,626 [2590932]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\ArrayIterator<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:40:47,669 [2590975]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\class-string<#ᢐ\TEnum.>'
+2026-03-08 15:40:47,675 [2590981]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\iterable<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:40:47,676 [2590982]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 15:40:58,815 [2602121]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:40:58,826 [2602132]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:00,867 [2604173]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:01,039 [2604345]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:01,202 [2604508]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:01,244 [2604550]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:01,456 [2604762]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\Illuminate\Database\Eloquent\class-string<static>,\Illuminate\Database\Eloquent\class-string<TCollection>>'
+2026-03-08 15:41:03,987 [2607293]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:03,994 [2607300]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:03,998 [2607304]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:04,614 [2607920]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:04,616 [2607922]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:04,627 [2607933]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:05,551 [2608857]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:05,552 [2608858]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:05,557 [2608863]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:06,685 [2609991]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:06,687 [2609993]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:06,694 [2610000]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:07,559 [2610865]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:07,563 [2610869]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:07,565 [2610871]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:14,082 [2617388]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:15,938 [2619244]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:16,001 [2619307]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:18,793 [2622099]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:18,967 [2622273]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:19,130 [2622436]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:19,176 [2622482]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:19,479 [2622785]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:19,619 [2622925]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\Illuminate\Database\Eloquent\class-string<static>,\Illuminate\Database\Eloquent\class-string<TCollection>>'
+2026-03-08 15:41:22,090 [2625396]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:22,093 [2625399]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:22,578 [2625884]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:22,584 [2625890]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:22,584 [2625890]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:22,654 [2625960]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:24,091 [2627397]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:24,096 [2627402]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:24,418 [2627724]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:24,424 [2627730]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:24,744 [2628050]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:24,749 [2628055]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:24,788 [2628094]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:25,121 [2628427]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:25,125 [2628431]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:25,945 [2629251]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:25,949 [2629255]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:25,985 [2629291]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:27,028 [2630334]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:27,034 [2630340]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:27,073 [2630379]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:28,210 [2631516]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:28,213 [2631519]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:28,250 [2631556]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:31,002 [2634308]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:31,014 [2634320]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:31,080 [2634386]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:47,756 [2651062]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:47,764 [2651070]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:47,838 [2651144]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:51,504 [2654810]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:41:53,104 [2656410]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:41:59,731 [2663037]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:41:59,731 [2663037]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:41:59,734 [2663040]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:42:02,278 [2665584]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:42:03,059 [2666365]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:43:18,830 [2742136]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:43:18,839 [2742145]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:43:18,927 [2742233]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:50:31,625 [3174931]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:50:32,611 [3175917]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:50:32,612 [3175918]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:50:32,616 [3175922]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:50:32,617 [3175923]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:50:32,617 [3175923]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:50:32,617 [3175923]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:50:32,617 [3175923]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:50:32,617 [3175923]   WARN - #org.editorconfig.language.schema.parser.EditorConfigJsonSchemaParser - Found illegal descriptor: {}
+2026-03-08 15:52:00,889 [3264195]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:52:36,924 [3300230]   WARN - #c.i.s.ComponentManagerImpl - com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+java.lang.ClassNotFoundException: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+	at com.intellij.util.lang.UrlClassLoader.findClass(UrlClassLoader.java:259)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass(ComponentManagerImpl.kt:1450)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass$default(ComponentManagerImpl.kt:1442)
+	at com.intellij.serviceContainer.ServiceDescriptorInstanceInitializer.loadInstanceClass(ServiceInstanceInitializer.kt:82)
+	at com.intellij.platform.instanceContainer.internal.LazyInstanceHolder.instanceClass(LazyInstanceHolder.kt:56)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders$process(ComponentManagerImpl.kt:1250)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders(ComponentManagerImpl.kt:1269)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllImplementationClasses(ComponentManagerImpl.kt:1242)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.findComponentClasses(SettingsSyncFiltering.kt:110)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.getRoamableCategory(SettingsSyncFiltering.kt:68)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.isSyncCategoryEnabled(SettingsSyncFiltering.kt:21)
+	at com.intellij.settingsSync.core.SettingsSyncIdeMediatorImpl.write(SettingsSyncIdeMediatorImpl.kt:154)
+	at com.intellij.configurationStore.CompoundStreamProvider.write(CompoundStreamProvider.kt:43)
+	at com.intellij.configurationStore.XmlElementStorage$XmlElementStorageSaveSessionProducer$XmlSaveSession.save(XmlElementStorage.kt:275)
+	at com.intellij.configurationStore.SaveSessionProducerManagerKt.saveSessions(SaveSessionProducerManager.kt:55)
+	at com.intellij.configurationStore.SaveSessionProducerManager.save(SaveSessionProducerManager.kt:40)
+	at com.intellij.configurationStore.ComponentStoreWithExtraComponents.doSave$suspendImpl(ComponentStoreWithExtraComponents.kt:56)
+	at com.intellij.configurationStore.ComponentStoreWithExtraComponents$doSave$1.invokeSuspend(ComponentStoreWithExtraComponents.kt)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+2026-03-08 15:52:36,926 [3300232]   WARN - #c.i.s.ComponentManagerImpl - com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), packagePrefix=null, state=active, parents=ContentModuleDescriptor(id=intellij.platform.execution.serviceView) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.libraries.ktor.client, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.clouds.docker.agent, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), )
+java.lang.ClassNotFoundException: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), packagePrefix=null, state=active, parents=ContentModuleDescriptor(id=intellij.platform.execution.serviceView) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.libraries.ktor.client, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=IDEA CORE, id=com.intellij, version=253.31033.138, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/lib), ContentModuleDescriptor(id=intellij.clouds.docker.agent, loadingRule=EMBEDDED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/.local/share/JetBrains/Toolbox/apps/phpstorm/plugins/clouds-docker-impl), )
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass(ComponentManagerImpl.kt:1446)
+	at com.intellij.serviceContainer.ComponentManagerImplKt.doLoadClass$default(ComponentManagerImpl.kt:1442)
+	at com.intellij.serviceContainer.ServiceDescriptorInstanceInitializer.loadInstanceClass(ServiceInstanceInitializer.kt:82)
+	at com.intellij.platform.instanceContainer.internal.LazyInstanceHolder.instanceClass(LazyInstanceHolder.kt:56)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders$process(ComponentManagerImpl.kt:1250)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllHolders(ComponentManagerImpl.kt:1269)
+	at com.intellij.serviceContainer.ComponentManagerImpl.processAllImplementationClasses(ComponentManagerImpl.kt:1242)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.findComponentClasses(SettingsSyncFiltering.kt:110)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.getRoamableCategory(SettingsSyncFiltering.kt:68)
+	at com.intellij.settingsSync.core.SettingsSyncFilteringKt.isSyncCategoryEnabled(SettingsSyncFiltering.kt:21)
+	at com.intellij.settingsSync.core.SettingsSyncIdeMediatorImpl.write(SettingsSyncIdeMediatorImpl.kt:154)
+	at com.intellij.configurationStore.CompoundStreamProvider.write(CompoundStreamProvider.kt:43)
+	at com.intellij.configurationStore.XmlElementStorage$XmlElementStorageSaveSessionProducer$XmlSaveSession.save(XmlElementStorage.kt:275)
+	at com.intellij.configurationStore.SaveSessionProducerManagerKt.saveSessions(SaveSessionProducerManager.kt:55)
+	at com.intellij.configurationStore.SaveSessionProducerManager.save(SaveSessionProducerManager.kt:40)
+	at com.intellij.configurationStore.ComponentStoreWithExtraComponents.doSave$suspendImpl(ComponentStoreWithExtraComponents.kt:56)
+	at com.intellij.configurationStore.ComponentStoreWithExtraComponents$doSave$1.invokeSuspend(ComponentStoreWithExtraComponents.kt)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+2026-03-08 15:56:47,041 [3550347]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 15:56:48,562 [3551868]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:56:48,572 [3551878]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:56:48,586 [3551892]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:57:32,876 [3596182]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:57:32,880 [3596186]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:57:32,889 [3596195]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:57:42,731 [3606037]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 15:57:42,740 [3606046]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 15:57:42,744 [3606050]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:58:37,602 [3660908]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 15:59:15,148 [3698454]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 15:59:15,148 [3698454]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 15:59:15,158 [3698464]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 15:59:16,998 [3700304]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 15:59:16,999 [3700305]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 15:59:16,999 [3700305]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 15:59:16,999 [3700305]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 15:59:16,999 [3700305]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 15:59:16,999 [3700305]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:00:13,402 [3756708]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:00:13,403 [3756709]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:00:13,403 [3756709]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:00:13,403 [3756709]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 16:00:13,404 [3756710]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 16:00:13,404 [3756710]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:00:14,361 [3757667]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:00:14,361 [3757667]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:00:14,362 [3757668]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:00:18,253 [3761559]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 2nd time: com.intellij.testFramework.fixtures.HeavyIdeaTestFixturePathProviderImpl
+2026-03-08 16:00:18,254 [3761560]   WARN - #c.i.s.ComponentManagerImpl - Suppressed a frequent exception logged for the 2nd time: com.intellij.docker.compose.ComposeFilesSynchronizedWithServiceView PluginClassLoader(plugin=ContentModuleDescriptor(id=intellij.clouds.docker.shared, loadingRule=REQUIRED) <- PluginMainDescriptor(name=Docker, id=Docker, version=253.31033.138, package=com.intellij.docker, isBundled=true, path=~/....
+2026-03-08 16:01:00,786 [3804092]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:01:00,787 [3804093]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:01:00,789 [3804095]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\HasMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:01:00,808 [3804114]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsToMany<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships,\Illuminate\Database\Eloquent\Relations\Pivot>'
+2026-03-08 16:01:00,808 [3804114]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<\Illuminate\Database\Eloquent\Model>'
+2026-03-08 16:01:12,928 [3816234]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:01:12,928 [3816234]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:01:12,936 [3816242]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:01:14,703 [3818009]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:01:14,704 [3818010]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:01:14,704 [3818010]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:01:14,721 [3818027]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 16:01:14,722 [3818028]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 16:01:14,722 [3818028]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:01:15,026 [3818332]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:01:15,026 [3818332]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:01:15,026 [3818332]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:01:15,027 [3818333]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 16:01:15,027 [3818333]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 16:01:15,027 [3818333]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:01:15,177 [3818483]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:01:15,177 [3818483]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:01:15,178 [3818484]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:01:15,178 [3818484]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 16:01:15,178 [3818484]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 16:01:15,178 [3818484]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:01:15,599 [3818905]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:01:15,599 [3818905]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:01:15,599 [3818905]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:01:15,600 [3818906]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 16:01:15,600 [3818906]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 16:01:15,600 [3818906]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:02:10,497 [3873803]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 16:05:30,433 [4073739]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:05:30,433 [4073739]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:05:30,442 [4073748]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:06:34,331 [4137637]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:06:34,332 [4137638]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:06:34,339 [4137645]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:06:35,549 [4138855]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:06:35,550 [4138856]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:06:35,550 [4138856]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:06:35,566 [4138872]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 16:06:35,566 [4138872]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 16:06:35,566 [4138872]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:07:08,253 [4171559]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:07:08,254 [4171560]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:07:08,255 [4171561]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:07:11,444 [4174750]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:07:11,445 [4174751]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:07:11,445 [4174751]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:07:11,445 [4174751]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,\int>'
+2026-03-08 16:07:11,445 [4174751]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\int,#ᢐ\TValue.>'
+2026-03-08 16:07:11,445 [4174751]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Closure<\int,\Throwable,\int>'
+2026-03-08 16:07:11,631 [4174937]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.>'
+2026-03-08 16:07:11,632 [4174938]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<\Throwable,\bool>'
+2026-03-08 16:07:11,632 [4174938]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\class-string<#ᢐ\TClass.>'
+2026-03-08 16:07:15,094 [4178400]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\LazyCollection<\int,#ᢐ\TModel.>'
+2026-03-08 16:07:15,129 [4178435]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\int,#ᢐ\TModel.>'
+2026-03-08 16:07:15,133 [4178439]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Collection<\int,#ᢐ\TModel.>'
+2026-03-08 16:07:15,478 [4178784]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 16:07:15,542 [4178848]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\EnumeratesValues<#ᢐ\TKey.,#ᢐ\TMapIntoValue.>'
+2026-03-08 16:07:15,543 [4178849]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\EnumeratesValues<#ᢐ\TMapToGroupsKey.,\Illuminate\Support\Traits\EnumeratesValues<int, TMapToGroupsValue>>'
+2026-03-08 16:07:15,548 [4178854]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\EnumeratesValues<#ᢐ\TFlatMapKey.,#ᢐ\TFlatMapValue.>'
+2026-03-08 16:07:15,548 [4178854]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\EnumeratesValues<#ᢐ\TKey.,#ᢐ\TMapSpreadValue.>'
+2026-03-08 16:07:15,553 [4178859]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TValue.,#ᢐ\TCombineValue.>'
+2026-03-08 16:07:15,555 [4178861]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TMapToDictionaryKey.,\array<int, TMapToDictionaryValue>>'
+2026-03-08 16:12:53,628 [4516934]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 16:14:40,835 [4624141]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:14:40,839 [4624145]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:14:40,933 [4624239]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:14:44,334 [4627640]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 16:14:50,791 [4634097]   WARN - #c.i.o.v.i.h.RemoteFileInfoImpl - Virtual local file not found for /home/leo78/.cache/JetBrains/PhpStorm2025.3/httpFileSystem/schema.json
+2026-03-08 16:14:56,895 [4640201]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:14:56,901 [4640207]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:14:56,959 [4640265]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:15:06,575 [4649881]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:15:06,586 [4649892]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:15:06,635 [4649941]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:16:30,771 [4734077]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\callable<#ᢐ\TValue.,#ᢐ\TDefault.>'
+2026-03-08 16:17:53,093 [4816399]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:17:53,099 [4816405]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:17:53,158 [4816464]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:17:54,694 [4818000]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 16:18:04,178 [4827484]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\ArrayIterator<#ᢐ\TKey.,#ᢐ\TValue.>'
+2026-03-08 16:18:04,192 [4827498]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\class-string<#ᢐ\TEnum.>'
+2026-03-08 16:18:04,473 [4827779]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Traits\class-string<#ᢐ\TEnum.>'
+2026-03-08 16:18:06,011 [4829317]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:18:06,015 [4829321]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:18:06,070 [4829376]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:18:07,318 [4830624]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:18:07,321 [4830627]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:18:07,359 [4830665]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:18:22,268 [4845574]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:18:22,274 [4845580]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:18:22,316 [4845622]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:18:37,258 [4860564]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:18:37,262 [4860568]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:18:37,296 [4860602]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:18:39,776 [4863082]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:18:39,780 [4863086]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:18:39,780 [4863086]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:18:39,819 [4863125]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:18:55,942 [4879248]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:18:55,945 [4879251]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:18:55,982 [4879288]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:19:10,947 [4894253]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:19:10,951 [4894257]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:19:10,986 [4894292]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:19:15,288 [4898594]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:19:15,296 [4898602]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:19:15,364 [4898670]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:19:31,045 [4914351]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:19:31,051 [4914357]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:19:31,095 [4914401]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:19:46,034 [4929340]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:19:46,039 [4929345]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:19:46,076 [4929382]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+2026-03-08 16:19:58,642 [4941948]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Concerns\class-string<#ᢐ\TRelatedModel.>'
+2026-03-08 16:19:58,645 [4941951]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Database\Eloquent\Relations\BelongsTo<#ᢐ\TRelatedModel.,\Illuminate\Database\Eloquent\Concerns\HasRelationships>'
+2026-03-08 16:19:58,686 [4941992]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\string,\mixed>'
+Opening in existing browser session.
+2026-03-08 16:28:29,022 [5452328]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\Illuminate\Support\Collection<#ᢐ\TKey.,#ᢐ\TValue.,#ᢐ\TMergeValue.>'
+2026-03-08 16:32:52,237 [5715543]   WARN - org.apache.velocity.deprecation - configuration key 'resource.loader' has been deprecated in favor of 'resource.loaders'
+2026-03-08 16:32:52,238 [5715544]   WARN - org.apache.velocity.deprecation - configuration key 'includes.resource.loader.instance' has been deprecated in favor of 'resource.loader.includes.instance'
+2026-03-08 16:34:57,392 [5840698]   WARN - #c.j.p.PhpIndexImpl - Invalid Signature '\array<\class-string<TNamedMock>,#ᢐ\TNamedMock.,\array<TNamedMock>>'
