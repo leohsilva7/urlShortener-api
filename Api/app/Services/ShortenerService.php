@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace App\Services;
 
-
 use Hashids\Hashids;
 
 final readonly class ShortenerService
@@ -25,15 +24,17 @@ final readonly class ShortenerService
         if ($id <= 0) {
             throw new \InvalidArgumentException('O ID deve ser um inteiro positivo');
         }
+
         return $this->hashids->encode($id);
     }
 
     public function decode(string $urlEncoded): int
     {
         $decodedArray = $this->hashids->decode($urlEncoded);
-        if (empty($decodedArray)){
+        if (empty($decodedArray)) {
             throw new \InvalidArgumentException('Hash Inválida');
         }
+
         return $decodedArray[0];
     }
 }

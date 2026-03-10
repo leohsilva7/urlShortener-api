@@ -1,10 +1,11 @@
 <template>
+  <h1>Encurtador de URL</h1>
   <form action="" @submit.prevent="onSubmit">
     <div class="div-url">
       <label for="url-id">Url: </label>
       <input type="text" name="url" id="url-id" required v-model="formData.url" />
 
-      <button type="submit">{{ loading ? 'Processando' : 'Encurtar URL!' }}</button>
+      <button type="submit" :disabled="loading">{{ loading ? 'Processando' : 'Encurtar URL!' }}</button>
     </div>
   </form>
   <p v-if="message">{{ message }}</p>
@@ -13,7 +14,6 @@
 <script setup>
 import { useShortener } from '@/composables/useShortener.js';
 import { reactive, ref } from 'vue';
-import router from '@/router/index.js';
 
 const { message, loading, createShortUrl } = useShortener();
 const result = ref(null);
@@ -29,3 +29,11 @@ const onSubmit = async function () {
   }
 };
 </script>
+<style scoped>
+h1{
+  color: white;
+}
+.div-url{
+
+}
+</style>

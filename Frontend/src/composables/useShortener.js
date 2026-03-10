@@ -4,7 +4,7 @@ import { useGetCookie } from '@/utils/cookie.js';
 export function useShortener() {
   const message = ref('');
   const loading = ref(false);
-  const { createCookie, getCookie } = useGetCookie();
+  const { getCookie } = useGetCookie();
   let active = true;
   async function createShortUrl(urlInput) {
     try {

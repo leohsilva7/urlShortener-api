@@ -3,18 +3,19 @@ import { RouterView } from 'vue-router';
 </script>
 
 <template>
-  <main class="app-layout">
-    <RouterView />
-  </main>
+    <main>
+      <RouterView />
+    </main>
 </template>
-
 <style scoped>
-.app-layout {
-  min-height: 100vh;
+main{
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  background-color: var(--color-background);
+  height: 100vh;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #181818;
 }
 </style>
